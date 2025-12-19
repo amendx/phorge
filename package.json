@@ -1,0 +1,15 @@
+{
+  "name": "phorge",
+  "version": "0.1.0",
+  "description": "A universal CLI scaffolding tool for quickly generating components, styles, tests, and boilerplate for Vue, React, Angular, and Svelte.",
+  "type": "module",
+  "bin": {
+    "phorge": "bin/phorge.js"
+  },
+  "dependencies": {
+    "commander": "^14.0.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
