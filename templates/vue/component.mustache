@@ -1,0 +1,18 @@
+<template>
+  <div class="{{componentName}}">
+    <p>{{displayName}} component is working!</p>
+  </div>
+</template>
+
+<script setup>
+import { ref } from 'vue'
+
+const message = ref('Hello from {{displayName}}!')
+</script>
+
+<style scoped>
+.{{componentName}} {
+  padding: 1rem;
+  border-radius: 0.375rem;
+}
+</style>

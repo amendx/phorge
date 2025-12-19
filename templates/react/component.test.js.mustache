@@ -1,0 +1,15 @@
+import React from 'react'
+import { render, screen } from '@testing-library/react'
+import {{componentName}} from '../{{componentName}}'
+
+describe('{{componentName}}', () => {
+  it('renders without crashing', () => {
+    render(<{{componentName}} />)
+    expect(screen.getByText('{{displayName}} component is working!')).toBeInTheDocument()
+  })
+
+  it('has the correct CSS class', () => {
+    const { container } = render(<{{componentName}} />)
+    expect(container.firstChild).toHaveClass('{{componentName}}')
+  })
+})
